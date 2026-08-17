@@ -1,2 +1,0 @@
-┌────────────────────────────────────────────────────────────────────────┐ │ RENDERER PROCESS (React 18) │ │ • Vite Compiler • HSL Vanilla CSS • UI State │ └───────────────────────────────────┬────────────────────────────────────┘ │ Preload Bridge (IPC Channels) ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ MAIN PROCESS (Electron CJS) │ │ • Node.js Engine • Secure IPC Dispatcher • Local Disk Storage │ │ • Bundled DB Drivers: pg | mysql2 | mongodb | sql.js │ └────────────────────────────────────────────────────────────────────────┘
-
